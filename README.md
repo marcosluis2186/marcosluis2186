@@ -21,9 +21,8 @@
 - ⚡ Fun fact **I was born in a small town in Cuba called Trinidad**
 
 ### Latest blog posts
-- [MIL-STD-2073-1E Method AE: Seal or Plug Openings with Method 10 DIBBS IDC Example]((https://doubleoenterprises.co/blog/mil-std-2073-1e-method-ae-seal-or-plug-openings-with-method-10-dibbs-idc-example)
-- [MIL-STD-2073-1E Method GX: ESD & EMI Protection in a Real DLA Solicitation
-](https://doubleoenterprises.co/blog/mil-std-2073-1e-method-gx-esd-emi-protection-in-a-real-dla-solicitation)
+- [MIL-STD-2073-1E Method AE: Seal or Plug Openings with Method 10 DIBBS IDC Example](https://doubleoenterprises.co/blog/mil-std-2073-1e-method-ae-seal-or-plug-openings-with-method-10-dibbs-idc-example)
+- [MIL-STD-2073-1E Method GX: ESD & EMI Protection in a Real DLA Solicitation](https://doubleoenterprises.co/blog/mil-std-2073-1e-method-gx-esd-emi-protection-in-a-real-dla-solicitation)
 
 
 <h3 align="left">Connect with me:</h3>
