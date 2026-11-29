@@ -8,12 +8,11 @@
 - 🔭 I’m currently working on [Riot Games](https://www.riotgames.com) via [X-Team](https://x-team.com)
 - 🔭 [AWS Community Builder since 2022](https://aws.amazon.com/developer/community/community-builders/community-builders-directory/?cb-cards.sort-by=item.additionalFields.cbName&cb-cards.sort-order=asc&awsf.builder-category=*all&awsf.location=*all&awsf.year=*all&cb-cards.q=Marcos%2BOrtiz&cb-cards.q_operator=AND)
 
-- 🌱 I’m currently building a federal contracting business from scratch called **[Double O Enterprises LLC](https://doubleoenterprises.co)**
+- 🌱 I’m currently building a federal contracting business from scratch called **[Double O Enterprises LLC](https://doubleoenterprises.co)**, a federal contracting business. Thanks to that work, I created two free tools for contractors: a [military packaging decoder tool](https://doubleoenterprises.co/tools/mil-std-2073-decoder) and a [desiccant calculator](https://doubleoenterprises.co/tools/desiccant-calculator) 
 
-- Favorite tool for content creation? **[Beehiiv](https://www.beehiiv.com/?via=marcos-ortiz))**
-- Favorite tools for cloud costs optimization? [CAST.AI](https://cast.ai/?ref_id=17) and [Cloudfix](https://cloudfix.com?utm_source=awsgravitonweekly.com)
+- Favorite tool for content creation? **[Beehiiv](https://www.beehiiv.com/?via=marcos-ortiz)**
 
-- 📝 I regularly write articles on [AWS Graviton Weekly, a newsletter focused on AWS Silicon](https://awsgravitonweekly.com?utm_source=github.com)
+- 📝 I regularly write articles on [AWS Graviton Weekly, a newsletter focused on AWS Silicon](https://awsgravitonweekly.com?utm_source=github.com), and in our company's [blog](https://doubleoenterprises.co/blog), focused on federal contracting, military packaging, and more.
 
 - 💬 Ask me about **[AWS Graviton](https://awsgravitonweekly.com), Apache Spark, Data Engineering, SQL, Python, and Federal Contracting**
 
@@ -22,8 +21,9 @@
 - ⚡ Fun fact **I was born in a small town in Cuba called Trinidad**
 
 ### Lastest blogs posts
-- [AWS Graviton Weekly # 118](https://awsgravitonweekly.com/posts/aws-graviton-weekly-118)
-- [AWS Graviton Weekly # 117](https://awsgravitonweekly.com/posts/aws-graviton-weekly-117)
+- [MIL-STD-2073-1E Method AE: Seal or Plug Openings with Method 10 (DIBBS IDC Example)]([https://awsgravitonweekly.com/posts/aws-graviton-weekly-118](https://doubleoenterprises.co/blog/mil-std-2073-1e-method-ae-seal-or-plug-openings-with-method-10-dibbs-idc-example))
+- [MIL-STD-2073-1E Method GX: ESD & EMI Protection in a Real DLA Solicitation
+]([https://awsgravitonweekly.com/posts/aws-graviton-weekly-117](https://doubleoenterprises.co/blog/mil-std-2073-1e-method-gx-esd-emi-protection-in-a-real-dla-solicitation))
 
 
 <h3 align="left">Connect with me:</h3>
