@@ -10,12 +10,12 @@
 
 - 🌱 I’m currently building a federal contracting business from scratch called **[Double O Enterprises LLC](https://doubleoenterprises.co)**
 
-- Favorite tool for content creation? **[Kit](https://partners.kit.com/sumz8bjxp7fp)**
+- Favorite tool for content creation? **[Beehiiv](https://www.beehiiv.com/?via=marcos-ortiz))**
 - Favorite tools for cloud costs optimization? [CAST.AI](https://cast.ai/?ref_id=17) and [Cloudfix](https://cloudfix.com?utm_source=awsgravitonweekly.com)
 
-- 📝 I regularly write articles on [helping people to improve their job application with out-of-the-box ideas](https://interestinggigs.com/?utm_source=github.com), and [AWS Graviton Weekly, a newsletter focused on AWS Silicon](https://awsgravitonweekly.com?utm_source=github.com)
+- 📝 I regularly write articles on [AWS Graviton Weekly, a newsletter focused on AWS Silicon](https://awsgravitonweekly.com?utm_source=github.com)
 
-- 💬 Ask me about **[AWS Graviton](https://awsgravitonweekly.com), Apache Spark, Data Engineering, SQL, Python**
+- 💬 Ask me about **[AWS Graviton](https://awsgravitonweekly.com), Apache Spark, Data Engineering, SQL, Python, and Federal Contracting**
 
 - 📫 How to reach me **marcosluis2186@gmail.com**
 
