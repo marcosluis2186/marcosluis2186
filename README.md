@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Marcos Ortiz</h1>
-<h3 align="center">a Data Engineer turned <a href="https://doubleoenterprises.co/consulting">federal contracting consultant</a>/h3>
+<h3 align="center">a Data Engineer turned <a href="https://doubleoenterprises.co/consulting">federal contracting consultant</a></h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=marcosluis2186&label=Profile%20views&color=0e75b6&style=flat" alt="marcosluis2186" /> </p>
 
