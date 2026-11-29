@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Marcos Ortiz</h1>
-<h3 align="center">a Data Engineer who loves writing and content creation</h3>
+<h3 align="center">a Data Engineer turned <a href="https://doubleoenterprises.co/consulting">federal contracting consultant</a>/h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=marcosluis2186&label=Profile%20views&color=0e75b6&style=flat" alt="marcosluis2186" /> </p>
 
-<p align="left"> <a href="https://twitter.com/marcosluis2186" target="blank"><img src="https://img.shields.io/twitter/follow/marcosluis2186?logo=twitter&style=for-the-badge" alt="marcosluis2186" /></a> </p>
+<p align="left"> <a href="https://x.com/marcosluis2186" target="blank"><img src="https://img.shields.io/twitter/follow/marcosluis2186?logo=twitter&style=for-the-badge" alt="marcosluis2186" /></a> </p>
 
 - 🔭 I’m currently working on [Riot Games](https://www.riotgames.com) via [X-Team](https://x-team.com)
 - 🔭 [AWS Community Builder since 2022](https://aws.amazon.com/developer/community/community-builders/community-builders-directory/?cb-cards.sort-by=item.additionalFields.cbName&cb-cards.sort-order=asc&awsf.builder-category=*all&awsf.location=*all&awsf.year=*all&cb-cards.q=Marcos%2BOrtiz&cb-cards.q_operator=AND)
